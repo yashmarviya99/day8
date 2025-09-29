@@ -1,0 +1,366 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    position: fixed;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#152635+50,5aa7e2+100 */
+    background: linear-gradient(to right, rgb(21, 38, 53) 50%, rgb(90, 167, 226) 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+}
+
+.navbar .navleft {
+    width: 55%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    background-color: #00050D;
+}
+
+.navbar .navleft .logo {
+    width: 22%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: #00050D;
+}
+
+.navbar .navleft .logo a {
+    text-decoration: none;
+    color: white;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.navbar .navleft .menu {
+    width: 56%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    text-decoration: none;
+    background-color: #00050D;
+}
+
+.navbar .navleft .subscription {
+    width: 22%;
+    height: 48px;
+    border-left: 3px solid #66696E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-decoration: none;
+    color: white;
+    background-color: #00050D;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.navbar .navright {
+    width: 45%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 14px;
+    padding-right: 2.5%;
+    background-color: #00050D;
+}
+
+.navbar .navright .search {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    background-color: #00050D;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .navright .language select {
+    width: 100%;
+    height: 50px;
+    font-size: 17px;
+    border: none;
+    background-color: #00050D;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .navright .seaction {
+    width: 6%;
+    height: 50px;
+    background-color: #00050D;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .navright .seaction i {
+    font-size: 22px;
+}
+
+.navbar .navright .profile {
+    width: 8%;
+    height: 50px;
+    border: 2px solid black;
+}
+
+.navbar .navright .profile img {
+    width: 100%;
+    height: 50px;
+}
+
+.navbar .navright .btn {
+    width: 16%;
+    height: 43px;
+    border-radius: 6px;
+    background-color: #157BCF;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* MAIN */
+.main {
+    width: 100%;
+    height: 658px;
+    background-image: url(./assats/movie.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.main .mainleft {
+    width: 50%;
+    height: 729px;
+    padding-block: 100px;
+    padding-inline: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.main .mainleft h1 {
+    font-size: 45px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.main .mainleft p {
+    font-weight: 500;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.main .mainleft .btn2 {
+    width: 35%;
+    height: 70px;
+    border-radius: 6px;
+    background-color: #F1F1F1;
+}
+
+.main .mainleft .btn2 button {
+    width: 100%;
+    height: 70px;
+    border: none;
+    border-radius: 6px;
+    background-color: #F1F1F1;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+
+.main2 {
+    width: 100%;
+    height: 650px;
+    background: linear-gradient(to right, #000000, #0731A1);
+    display: flex;
+    justify-content: space-between;
+
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#000000+36,000000+42,000000+50,032274+80&1+1,0.73+60 */
+    background: linear-gradient(45deg, rgba(0, 0, 0, 1) 1%, rgba(0, 0, 0, 0.84) 36%, rgba(0, 0, 0, 0.81) 42%, rgba(0, 0, 0, 0.77) 50%, rgba(1, 11, 39, 0.73) 60%, rgba(3, 34, 116, 0.73) 80%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+}
+
+.main2 .mainleft2 {
+    width: 42%;
+    height: 650px;
+    padding-block: 100px;
+    padding-inline: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.main2 .mainleft2 h1 {
+    font-size: 45px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.main2 .mainleft2 p {
+    font-weight: 500;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.main2 .mainleft2 .btn2 {
+    width: 20%;
+    height: 65px;
+    border-radius: 6px;
+    background-color: #F1F1F1;
+}
+
+.main2 .mainleft2 .btn2 button {
+    width: 100%;
+    height: 65px;
+    border: none;
+    border-radius: 6px;
+    background-color: #F1F1F1;
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+.mainright2 {
+    width: 50%;
+    height: 650px;
+    background-color: #000000;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.mainright2 img {
+    width: 100%;
+    height: 650px;
+}
+
+
+.main3 {
+    width: 100%;
+    height: 750px;
+    background-color: #00050D;
+    display: flex;
+}
+
+.main3 .mainleft3 {
+    width: 50%;
+    height: 750px;
+    padding-block: 80px;
+    padding-inline: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.main3 .mainleft3 h1 {
+    font-size: 45px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.main3 .mainleft3 p {
+    font-weight: 500;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.main3 .mainright3 {
+    width: 50%;
+    height: 750px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-block: 80px;
+    gap: 14px;
+}
+
+.main3 .mainright3 .box {
+    width: 30%;
+    height: 190px;
+    border-radius: 10px;
+}
+
+.main3 .mainright3 .box img {
+    width: 100%;
+    height: 190px;
+    border-radius: 10px;
+}
+
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    height: 200px;
+    background-color: #222222;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .img {
+    width: 18%;
+    height: 45;
+}
+
+.footer .img img {
+    width: 100%;
+    height: 62;
+}
+
+.footer .list {
+    width: 30%;
+    height: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer .list a {
+    color: #5D95D1;
+    font-weight: 500;
+}
+
+.footer p {
+    width: 30%;
+    height: 25px;
+    color: #8197A4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
